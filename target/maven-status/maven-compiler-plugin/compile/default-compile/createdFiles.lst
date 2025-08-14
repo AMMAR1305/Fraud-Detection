@@ -1,0 +1,7 @@
+com\example\fraudchecker\controller\TransactionController.class
+com\example\fraudchecker\repository\TransactionRepository.class
+com\example\demo\repository\JpaRepository.class
+com\example\fraudchecker\PageController.class
+com\example\fraudchecker\FraudCheckerApplication.class
+com\example\fraudchecker\entity\Transaction.class
+com\example\fraudchecker\config\WebConfig.class
